@@ -91,7 +91,7 @@ searches:
   # seller if they're collection-only). £50 cap, except the premium models.
   - name: "Sage coffee machines (faulty)"
     query: "sage"
-    max_price: 50                       # Bambino, Duo-Temp, Barista Express, Creatista...
+    max_price: 50                       # Bambino, Duo-Temp, Barista Express...
     repair_only: true
     premium:
       - max_price: 200
@@ -255,6 +255,7 @@ filters:
     - repair service    # "Diagnostic & Repair Service" — a service, not a machine
     - diagnostic
     - creami            # Ninja Creami ice-cream maker lands in "Other" (159902)
+    - creatista         # Sage/Nespresso Creatista: not wanted (Dec 2026)
     # -- novelty / non-white-goods that live in the fridge categories --
     - mini fridge
     - mini-fridge
